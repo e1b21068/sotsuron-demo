@@ -1,0 +1,13 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="YourNamespace.VMCloseView">
+	<StackPanel>
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10">仮想マシンで起動してます</TextBlock>
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10">物理マシンでの起動に切り替えてください</TextBlock>
+		<TextBlock HorizontalAlignment="Center" FontSize="10" Margin="0 10"></TextBlock>
+		<Button HorizontalAlignment="Center" FontSize="24" Content="終了" Click="OnNavigateToCloseApp" />
+		<TextBlock HorizontalAlignment="Center" FontSize="10" Margin="0 10"></TextBlock>
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10">アプリケーションの終了には時間が掛かります</TextBlock>
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10">ボタンクリック後少々お待ちください</TextBlock>
+	</StackPanel>
+</UserControl>

@@ -1,0 +1,18 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:YourNamespace"
+             x:Class="YourNamespace.ListTestView"
+             x:DataType="vm:ListTestViewModel">
+
+	<StackPanel>
+		<Button x:Name="SendButton" Content="Send Data" Command="{Binding SubmitDataCommand}" />
+		<ListBox ItemsSource="{Binding ContainerList}" SelectedItem="{Binding SelectedContainer}">
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+					<TextBlock Text="{Binding [name]}" />
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+		</ListBox>
+		<TextBlock Text="{Binding SelectedContainerJpName}" />
+	</StackPanel>
+</UserControl>

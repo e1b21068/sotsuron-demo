@@ -1,0 +1,26 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="YourNamespace.HomeView">
+	<StackPanel>
+
+		<!--Button HorizontalAlignment="Center" FontSize="24" Margin="0 10" Content="授業" Click="OnNavigateToClassworkView" /-->
+		<Button HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" Margin="0 10" Content="試験" Click="OnNavigateToTestStartView" />
+		<TextBlock FontSize="10" HorizontalAlignment="Center"></TextBlock>
+		<TextBlock FontSize="24" HorizontalAlignment="Center">アプリケーションが異常終了した際に、管理者に連絡してください</TextBlock>
+		<TextBlock FontSize="10" HorizontalAlignment="Center"></TextBlock>
+		<TextBlock FontSize="24" HorizontalAlignment="Center">アプリケーションの終了は通常終了または✕ボタンで終了してください</TextBlock>
+		<TextBlock FontSize="10" HorizontalAlignment="Center"></TextBlock>
+		<TextBlock FontSize="24" HorizontalAlignment="Center">試験中に表示される時間は数秒の誤差があります</TextBlock>
+
+		<TextBlock FontSize="10" HorizontalAlignment="Center"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="Norton"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="McAfee"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="Avast"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="Kaspersky"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="Bitdefender"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="ESETNOD32"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="TrendMicro"></TextBlock>
+		<TextBlock FontSize="20" HorizontalAlignment="Center" x:Name="Unknown"></TextBlock>
+
+	</StackPanel>
+</UserControl>

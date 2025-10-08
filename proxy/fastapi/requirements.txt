@@ -1,0 +1,4 @@
+uvicorn
+fastapi
+ldap3
+python-multipart

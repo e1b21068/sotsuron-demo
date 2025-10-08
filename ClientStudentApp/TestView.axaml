@@ -1,0 +1,12 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="YourNamespace.TestView">
+
+	<StackPanel Margin="20">
+		<TextBlock FontSize="39" HorizontalAlignment="Center">試験時間</TextBlock>
+		<StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+			<TextBlock Name="TimerText" FontSize="39" HorizontalAlignment="Center"/>
+		</StackPanel>
+		<TextBlock FontSize="24" HorizontalAlignment="Center">試験時間には数秒の誤差があります</TextBlock>
+	</StackPanel>
+</UserControl>

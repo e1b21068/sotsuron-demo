@@ -1,0 +1,29 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:vm="clr-namespace:YourNamespace"
+             x:Class="YourNamespace.ClassPageView"
+			 x:DataType="vm:ClassPageViewModel">
+	<StackPanel>
+		<Button HorizontalAlignment="Left" Content="back" Click="OnNavigateToClassworkView" />
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10" x:Name="SubjectName">科目名</TextBlock>
+
+		<ListBox ItemsSource="{Binding ClassfileList}" SelectedItem="{Binding SelectedClassfile}">
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+					<TextBlock Text="{Binding [name]}" />
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+		</ListBox>
+		<TextBlock Text="{Binding SelectedClassfileName}" />
+		<TextBlock Margin="0 5"></TextBlock>
+		
+		<TextBlock x:Name="markdownTextBlock" TextWrapping="Wrap" />
+
+		<Button Name="CheckProxyButton" Content="Check Proxy Settings" Click="OnCheckProxyButtonClick"/>
+		<TextBlock Margin="0 10" x:Name="proxyenabletext">proxy</TextBlock>
+		<TextBlock Margin="0 10" x:Name="proxyservertext">proxy</TextBlock>
+
+		<Button HorizontalAlignment="Right" Name="FileSelect" Content="FileOpen" Click="OnFileOpenButtonClick"/>
+
+	</StackPanel>
+</UserControl>

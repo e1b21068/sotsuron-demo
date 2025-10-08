@@ -1,0 +1,22 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:vm="clr-namespace:YourNamespace"
+             x:Class="YourNamespace.StartView"
+			 x:DataType="vm:StartViewModel">
+	<StackPanel>
+		<Button HorizontalAlignment="Left" Content="back" Click="OnNavigateToMainView" />
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10" x:Name="SubjectName">科目選択</TextBlock>
+
+		<TextBlock Margin="0 5">試験開催科目:</TextBlock>
+		<ListBox ItemsSource="{Binding ContainerList}" SelectedItem="{Binding SelectedContainer}">
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+					<TextBlock FontSize="18" Text="{Binding [JpName]}" />
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+		</ListBox>
+		<TextBlock Margin="0 5"></TextBlock>
+		<TextBlock HorizontalAlignment="Center" FontSize="20" Text="{Binding SelectedContainerJpName}" />
+		<Button HorizontalAlignment="Center" FontSize="24" Content="決定" Click="OnNavigateToTestView" />
+	</StackPanel>
+</UserControl>

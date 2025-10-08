@@ -1,0 +1,11 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="YourNamespace.TestWaitView">
+	<StackPanel>
+		<Button Content="Back" Click="OnNavigateToMainView" />
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10" x:Name="SubjectName">Wait</TextBlock>
+
+		<TextBlock HorizontalAlignment="Center" FontSize="24" Margin="0 10">試験開始まで待機してください</TextBlock>
+
+	</StackPanel>
+</UserControl>

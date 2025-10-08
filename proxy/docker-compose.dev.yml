@@ -1,0 +1,14 @@
+services:
+  react:
+    container_name: react
+    build:
+      context: ./react
+      dockerfile: Dockerfile
+    volumes:
+      - type: bind
+        source: ./react
+        target: /usr/src/app
+    command: bash -c "HTTPS=true npm start"
+    ports:
+      - "3000:3000"
+    stdin_open: true #標準入力をコンテナと紐付ける
